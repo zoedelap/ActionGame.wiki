@@ -34,3 +34,8 @@ Input Devices: Keyboard and Mouse
 #### Premise
 
 #### Player's Role
+
+## Game Team
+Zoe Delap -  
+Sean McLaughlin -  
+Logan Grisby -  
