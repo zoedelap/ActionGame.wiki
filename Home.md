@@ -5,7 +5,7 @@ Logan Grisby
 October 31, 2023
 
 ## Game Overview
-Title: **Insert title here**
+Title: **Insert title here**  
 Platform: Desktop, WebGL  
 Genre: Action
 Rating: E  
