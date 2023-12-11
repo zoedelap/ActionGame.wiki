@@ -34,16 +34,18 @@
 
 ### UI Scripts
 **Button Manager** - Sean McLaughlin
--
+- handles pause, menu, restart, instructions, and credits button functionality in all scenes
 
 **Dynamic Inset** - Sean McLaughlin
--
+- calculates positioning for the pause menu
 
 **Health** - Sean McLaughlin
--
+- handles player health logic
+- loads game over panel on death
+- decrements on collisions with enemies
 
 **Health Bar** - Sean McLaughlin
--
+- update health bar on screen
 
 
 ### Misc Scripts
