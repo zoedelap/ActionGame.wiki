@@ -1,1 +1,0 @@
-<a href="https://www.vecteezy.com/free-png/key">Key PNGs by Vecteezy</a>
