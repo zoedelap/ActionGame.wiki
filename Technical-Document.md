@@ -1,7 +1,51 @@
 ## Asset List and External Libraries
-*From instructions: List who is working on what assets and where you got them. [Example](https://github.com/csg-utulsa/Froglet-Islet/wiki/Asset-List)*
+### External Assets
+<a href="https://www.vecteezy.com/free-png/key">Key PNGs by Vecteezy</a>
+
+[Free Chibi Cat](https://assetstore.unity.com/packages/3d/characters/animals/mammals/free-chibi-cat-165490) by Ladymito is licensed under the [Standard Unity Asset Store EULA](https://unity.com/legal/as-terms)
+
+[Cute Mouse](https://skfb.ly/orQHW) by 🎀 ★彡[ꜰᴇʟɪx ʏᴀᴅᴏᴍɪ]彡★ 🎀 is licensed under [Creative Commons Attribution](http://creativecommons.org/licenses/by/4.0/).
+
+[Red Wood Background Image](https://www.freepik.com/free-photo/red-wood-texture-background_22415415.htm#query=red%20wood%20texture&position=25&from_view=keyword&track=ais&uuid=4b11229c-20e7-4006-aee6-2e57a7df587d) by BiZkettE1 on Freepik
+
 ## Class Descriptions
-*From instructions: List out each class, description, and who is the lead developer for it*
+### Enemy Scripts
+**Enemy Navigation** - Zoe Delap
+- moves enemies towards a target transform
+- detects obstacles and makes enemies jump over them
+
+**Enemy Spawner** - Zoe Delap
+- spawns enemies 
+- increases how frequently enemies are spawned as gameplay continues
+
+
+### Melee Scripts
+**Melee Attack Manager** - borrowed from Zoe's Production class with modifications
+- handles logic for starting an attack and implementing a cooldown between attacks
+
+**Melee Hitbox** - borrowed from Zoe's Production class with modifications
+- handles rotating the melee attack hitbox and killing the enemies it collides with
+
+
+### Power Up Scripts
+**Power Up** - Zoe Delap and Logan Grisby
+- handles behavior of power ups
+
+
+### UI Scripts
+**Button Manager** - Sean McLaughlin
+**Dynamic Inset** - Sean McLaughlin
+**Health** - Sean McLaughlin
+**Health Bar** - Sean McLaughlin
+
+
+### Misc Scripts
+**Key Manager** - Zoe Delap
+- maintains a count of the number of keys the player has collected
+- locks doors when the player collides with them while a key is in their possesion
+- updates the UI with the number of keys
+- completes the level when the player has locked all doors
+- counts the number of doors in the level at the start
 
 ## Coding Guidelines
 - Follow standard C# conventions
