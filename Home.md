@@ -1,11 +1,11 @@
-# Concept Document: **Insert Title Here**
+# Concept Document: **Barn Brawl**
 Zoe Delap
 Sean McLaughlin
 Logan Grisby
 December 07, 2023
 
 ## Game Overview
-Title: **Insert title here**  
+Title: **Barn Brawl**  
 Platform: Desktop, WebGL  
 Genre: Action
 Rating: E  
@@ -14,9 +14,11 @@ Target Market: Casual Gamers
 ### High Concept
 
 #### Game Vision
-[Title] is an action game where we aim to have to have the player try to eliminate as much mice as they can while staying alive. If will feature many levels with enemies ranging from mice, birds, barn owls, and squires. All of the enemies and the environment aid in having the player be immersed in the gameplay and the light story.
+Barn Brawl is an immersive action game where players embark on a feline adventure to eliminate pesky mice while navigating a perilous barn environment. The game features multiple levels teeming with adversaries. The enemies and the environment enhance the player's engagement, complemented by a playful narrative.
 
-The entire game is planned to be launched in levels with the first level being the easiest and the last level being the hardest. If given more time, another feature of the game could include seasonal changes with different enemies and abilities.
+In true platformer style, players traverse the barn, collecting power-ups to enhance their cat skills and confront strategically placed enemy spawn points. However, the challenge doesn't end there – players must also collect keys scattered throughout the barn to lock the doors that enemies use to infiltrate. Once all doors are locked, the level is complete. The game unfolds in a progressive manner, with each level increasing in difficulty, offering a rewarding challenge for players as they advance from the easiest to the most challenging stages.
+
+Looking ahead, the developers envision potential updates that introduce seasonal changes, bringing forth different enemies and unique abilities. This future feature aims to provide players with an ever-evolving and refreshing gaming experience, promising additional layers of complexity and excitement as they continue their quest to master the art of barn cat combat.
 
 
 #### X-Statement
@@ -26,8 +28,9 @@ Your farmer needs your help!
 
 ## Game Features
 ### Unique Selling Point
-* Cute enemies ranging from mice to barn owls
-* Ability to level up your cat senses to win the game
+* Cute enemies
+* Dynamic power ups when player's health is low
+* Ability to level up your cat senses through power ups to win the game
 * Different environmental levels and scenes
 
 ### Other Key Features (possible future implementations)
@@ -40,15 +43,15 @@ Web Browser: A modern and up-to-date web browser (e.g., Google Chrome, Mozilla F
 Internet Connection: Required to play in browser via itch.io  
 Input Devices: Keyboard and Mouse
 ## Game Objectives
-Eliminate the mice by either attacking or jumping on them. Stay alive for as long as possible else the objective will be lost.
+Eliminate the mice attacking them. Stay alive for as long as possible else the objective will be lost.
 
 ## Game Synopsis
 
 #### Premise
-You are a sneaky farm cat trying to protect the farmer's crops from these pesky mice! Help your farmer out by eliminating the mice and saving the feed.
+You are a sneaky farm cat trying to protect the farmer's barn from these pesky mice! Help your farmer out by eliminating the mice and locking the doors they crawled through.
 
 #### Player's Role
-The player's role is to survive as long as possible while protecting the farmer's hard earned feed from the various mice, barn owls, and other enemies in the world.
+The player's role is to survive as long as possible and lock out the enemies.
 
 ## Game Team
 Zoe Delap -  
